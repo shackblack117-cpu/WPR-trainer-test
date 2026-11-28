@@ -60,3 +60,6 @@ window.WEB_QUIZ = [
 {q:'What does the dependency array of useEffect control?',a:'It tells React which reactive values the effect depends on, so React can re-run the effect when those values change. An empty array means no reactive dependencies; the effect runs after mount (with development-mode caveats).'},
 {q:'Explain controlled input in React.',a:'A controlled input gets its value from React state and updates that state through an onChange handler, keeping the displayed value synchronized with application state.'}]}
 ];
+
+// Load the additional JavaScript and React questions before quiz/exam page scripts run.
+document.write('<script src="web-javascript-bank.js"><\/script>');
