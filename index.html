@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f7fb">
+  <title>Web Study Lab — Lập trình Web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .web-home{max-width:1050px;margin:auto;padding:0 28px}.wh-head{height:74px;display:flex;align-items:center;border-bottom:1px solid var(--line)}.wh-brand{font:800 19px Manrope,sans-serif;color:var(--ink);letter-spacing:-.6px}.wh-brand span{color:var(--purple)}.wh-hero{padding:46px 0 28px;display:flex;align-items:center;justify-content:space-between;gap:28px}.wh-eyebrow{font-size:9px;font-weight:800;letter-spacing:1.4px;color:var(--purple)}.wh-hero h1{font:800 34px/1.2 Manrope,sans-serif;letter-spacing:-1px;margin:11px 0}.wh-hero p{font-size:12px;color:#85879a;line-height:1.7;max-width:540px}.wh-badge{width:114px;height:114px;border-radius:32px;background:linear-gradient(145deg,#a18aff,#684bd9);box-shadow:0 15px 35px #7658e844;color:white;display:grid;place-items:center;font-size:48px;transform:rotate(7deg);flex:none}.wh-actions{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:13px 0 36px}.wh-action{position:relative;display:block;text-decoration:none;background:white;border:1px solid #eeedf4;border-radius:14px;padding:21px;min-height:158px;transition:.18s}.wh-action:hover{transform:translateY(-3px);border-color:#d7cdfc;box-shadow:var(--shadow)}.wh-action-icon{display:grid;place-items:center;width:39px;height:39px;border-radius:12px;background:#f0edff;color:var(--purple);font-size:18px;margin-bottom:15px}.wh-action.code .wh-action-icon{background:#e8f7f0;color:#32a77a}.wh-action.exam .wh-action-icon{background:#fff2e5;color:#df9a37}.wh-action strong{display:block;font:700 15px Manrope,sans-serif;color:var(--ink);margin-bottom:6px}.wh-action p{font-size:10px;color:#8c8d9d;margin:0;line-height:1.6}.wh-arrow{position:absolute;right:18px;bottom:18px;color:var(--purple);font-weight:800;font-size:10px}.wh-section-title{font:700 16px Manrope,sans-serif;margin:0 0 12px}.wh-weeks{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.wh-week{background:white;border:1px solid #efeff4;border-radius:9px;padding:11px;font-size:9px;color:#747587}.wh-week b{display:block;font-size:8px;color:var(--purple);margin-bottom:5px;letter-spacing:.7px}.wh-foot{padding:22px 0 35px;color:#9a9baa;font-size:9px;line-height:1.6}.wh-source{color:#a2a2ae}@media(max-width:800px){.wh-actions{grid-template-columns:1fr 1fr}.wh-action.exam{grid-column:1/-1}}@media(max-width:600px){.web-home{padding:0 16px}.wh-hero{padding:30px 0 20px}.wh-hero h1{font-size:27px}.wh-badge{width:73px;height:73px;border-radius:22px;font-size:31px}.wh-actions{grid-template-columns:1fr}.wh-action.exam{grid-column:auto}.wh-action{min-height:140px}.wh-weeks{grid-template-columns:repeat(2,1fr)}}
+  </style>
+</head>
+<body><main class="web-home">
+  <header class="wh-head"><div class="wh-brand">Web<span>Study</span> Lab</div></header>
+  <section class="wh-hero"><div><div class="wh-eyebrow">MÔN LẬP TRÌNH WEB</div><h1>Chọn cách bạn<br>muốn học hôm nay.</h1><p>Ôn bài theo lecture, luyện một lượt thi ngẫu nhiên hoặc mở phòng thực hành để viết và chạy HTML, CSS, JavaScript.</p></div><div class="wh-badge">&lt;/&gt;</div></section>
+  <section class="wh-actions">
+    <a class="wh-action" href="web-quiz.html"><span class="wh-action-icon">▤</span><strong>Luyện câu hỏi</strong><p>Chọn lecture, làm trắc nghiệm hoặc câu trả lời ngắn theo tuần.</p><span class="wh-arrow">Bắt đầu →</span></a>
+    <a class="wh-action exam" href="web-exam.html"><span class="wh-action-icon">◷</span><strong>Phòng thi mô phỏng</strong><p>Thi ngẫu nhiên 20–120 câu, có tính giờ, chấm điểm và xem giải thích.</p><span class="wh-arrow">Vào phòng thi →</span></a>
+    <a class="wh-action code" href="web-studio.html"><span class="wh-action-icon">⌘</span><strong>Phòng code tutorial</strong><p>Soạn HTML/CSS/JavaScript, chạy thử và xem kết quả cùng console.</p><span class="wh-arrow">Mở editor →</span></a>
+  </section>
+  <h2 class="wh-section-title">Lộ trình 12 lecture</h2>
+  <section class="wh-weeks"><div class="wh-week"><b>01</b>WWW, HTML & CSS</div><div class="wh-week"><b>02</b>CSS & JavaScript 1</div><div class="wh-week"><b>03</b>JavaScript 2</div><div class="wh-week"><b>04</b>Promises & JSON</div><div class="wh-week"><b>05</b>Fetch APIs</div><div class="wh-week"><b>06</b>Node.js 1</div><div class="wh-week"><b>07</b>Node.js 2</div><div class="wh-week"><b>08</b>Node.js 3</div><div class="wh-week"><b>09</b>Database</div><div class="wh-week"><b>10</b>MongoDB</div><div class="wh-week"><b>11</b>Intro ReactJS</div><div class="wh-week"><b>12</b>ReactJS Final</div></section>
+  <footer class="wh-foot">Chọn một hoạt động phía trên để bắt đầu học. Bộ câu hỏi hiện được sắp theo chủ đề lecture.</footer>
+</main></body></html>
