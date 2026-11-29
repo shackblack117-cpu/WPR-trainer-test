@@ -64,3 +64,4 @@ window.WEB_QUIZ = [
 // Load the additional JavaScript and React questions before quiz/exam page scripts run.
 document.write('<script src="web-javascript-bank.js"><\/script>');
 document.write('<script src="web-css-bank.js"><\/script>');
+document.write('<script src="web-short-rewrite.js"><\/script>');
