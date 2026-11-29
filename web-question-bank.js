@@ -121,3 +121,16 @@ window.WEB_EXTRA_MCQ = [
 ['Where should a user-triggered form submission usually be handled?','In the form onSubmit event handler','In CSS','Inside a key prop','In package-lock.json',0,'Event handlers are the direct place for user-triggered actions.']
 ]}
 ];
+
+// Refresh simulation sizes after the supplementary bank is available.
+const examCountSelect = document.querySelector('#exam-count');
+if (examCountSelect) {
+  const totalExamQuestions = (window.WEB_QUIZ || []).reduce((n, week) => n + week.mcq.length, 0) +
+    (window.WEB_EXTRA_MCQ || []).reduce((n, week) => n + week.items.length, 0);
+  const totalOption = [...examCountSelect.options].find(option => option.textContent.startsWith('Toàn bộ ngân hàng'));
+  if (totalOption) { totalOption.value = String(totalExamQuestions); totalOption.textContent = `Toàn bộ ngân hàng · ${totalExamQuestions} câu`; }
+  else { const option = document.createElement('option'); option.value = String(totalExamQuestions); option.textContent = `Toàn bộ ngân hàng · ${totalExamQuestions} câu`; examCountSelect.append(option); }
+  if (totalExamQuestions >= 200 && ![...examCountSelect.options].some(option => option.value === '200')) {
+    const option = document.createElement('option'); option.value = '200'; option.textContent = '200 câu · khoảng 140 phút'; examCountSelect.append(option);
+  }
+}
