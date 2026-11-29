@@ -65,3 +65,6 @@ window.WEB_QUIZ = [
 document.write('<script src="web-javascript-bank.js"><\/script>');
 document.write('<script src="web-css-bank.js"><\/script>');
 document.write('<script src="web-short-rewrite.js"><\/script>');
+document.write('<script src="web-lecture-mcq-bank.js"><\/script>');
+document.write('<script src="web-final-style-replacements.js"><\/script>');
+document.write('<script src="web-essay-bank.js"><\/script>');

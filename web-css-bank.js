@@ -155,9 +155,9 @@ for (const extra of window.WEB_CSS_BANK) {
   week.mcq.push(...extra.mcq.map(q => ({ q: q[0], o: q.slice(1, 5), a: q[5], e: q[6] })));
   week.short.push(...extra.short.map(q => ({ q: q[0], a: q[1] })));
 }
-const stats = document.querySelectorAll('.web-stats .web-chip');
-if (stats[1]) stats[1].textContent = `${(window.WEB_QUIZ || []).reduce((n, w) => n + w.mcq.length, 0)} câu trắc nghiệm`;
-if (stats[2]) stats[2].textContent = `${(window.WEB_QUIZ || []).reduce((n, w) => n + w.short.length, 0)} câu short answer`;
+const cssStats = document.querySelectorAll('.web-stats .web-chip');
+if (cssStats[1]) cssStats[1].textContent = `${(window.WEB_QUIZ || []).reduce((n, w) => n + w.mcq.length, 0)} câu trắc nghiệm`;
+if (cssStats[2]) cssStats[2].textContent = `${(window.WEB_QUIZ || []).reduce((n, w) => n + w.short.length, 0)} câu short answer`;
 const countSelect = document.querySelector('#exam-count');
 if (countSelect) {
   const allMcq = (window.WEB_QUIZ || []).reduce((n, w) => n + w.mcq.length, 0) +
