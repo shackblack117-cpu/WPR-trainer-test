@@ -81,7 +81,8 @@
         body=`<div class="review-options">${q.o.map((value,i)=>`<div class="review-option${i===q.a?' is-correct':''}${i===answer&&i!==q.a?' is-wrong':''}"><span class="review-option-letter">${String.fromCharCode(65+i)}.</span><span class="review-option-text">${esc(value)}</span>${i===q.a?'<span class="review-option-badge">✓ Đáp án đúng</span>':i===answer?'<span class="review-option-badge">✕ Bạn đã chọn</span>':''}</div>`).join('')}</div>`;explanation=q.e||'';
       }else if(q.type==='short'){
         const right=norm(answer)===norm(q.a);state=right?'answered-correct':answer?'answered-wrong':'answered-empty';status=right?'Ch\u00ednh x\u00e1c':answer?'Ch\u01b0a ch\u00ednh x\u00e1c':'Ch\u01b0a tr\u1ea3 l\u1eddi';
-        body=`<div class="review-explanation ${right?'answer-correct':answer?'answer-wrong':''}"><strong>${answer?'C\u00e2u tr\u1ea3 l\u1eddi c\u1ee7a b\u1ea1n':'B\u1ecf tr\u1ed1ng'}</strong><p>${esc(answer||'—')}</p><strong>\u0110\u00e1p \u00e1n g\u1ee3i \u00fd</strong><p>${esc(q.a)}</p></div>`;
+        const modelAnswer=String(q.a ?? q.answer ?? 'Chưa có đáp án mẫu');
+        body=`<div class="review-explanation ${right?'answer-correct':answer?'answer-wrong':''}"><strong>${answer?'Câu trả lời của bạn':'Bỏ trống'}</strong><p>${esc(answer||'—')}</p><div class="short-answer-key"><span>ĐÁP ÁN MẪU · SHORT ANSWER</span><strong>${esc(modelAnswer)}</strong></div></div>`;
       }else{
         state='answered-empty';status='T\u1ef1 \u0111\u00e1nh gi\u00e1';
         body=`<div class="review-explanation"><strong>B\u00e0i l\u00e0m c\u1ee7a b\u1ea1n</strong><pre>${esc(answer||'Ch\u01b0a tr\u1ea3 l\u1eddi')}</pre><details><summary>\u0110\u00e1p \u00e1n m\u1eabu v\u00e0 rubric</summary><pre>${esc(q.a)}</pre><ul>${q.rubric.map(item=>`<li>${esc(item)}</li>`).join('')}</ul></details></div>`;
