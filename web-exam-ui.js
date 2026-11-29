@@ -1,6 +1,15 @@
 (() => {
   const $ = selector => document.querySelector(selector);
-  const weeks = window.WEB_QUIZ || [];
+  const themeButton = $('#theme-toggle');
+  const savedTheme = localStorage.getItem('webExamTheme') || 'light';
+  document.documentElement.dataset.theme = savedTheme;
+  themeButton.textContent = savedTheme === 'dark' ? '☀️ Sáng' : '🌙 Tối';
+  themeButton.onclick = () => {
+    const nextTheme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = nextTheme;
+    localStorage.setItem('webExamTheme', nextTheme);
+    themeButton.textContent = nextTheme === 'dark' ? '☀️ Sáng' : '🌙 Tối';
+  };  const weeks = window.WEB_QUIZ || [];
   const esc = value => String(value).replace(/[&<>"']/g, character => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[character]));
   for (const week of weeks) {
     const option = document.createElement('option'); option.value = week.week;
